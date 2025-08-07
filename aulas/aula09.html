@@ -1,0 +1,107 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>May-guia aula 09</title>
+    
+    <link rel="shortcut icon" href="../imagens/homemcoelho.32.png" type="image/x-icon">
+
+
+
+</head>
+
+<style>
+    body {
+        background-color: rgb(252, 217, 229);
+    }
+
+    mark {
+        background-color: lightpink;
+    }
+</style>
+
+
+
+
+
+<body>
+    <h1>&#x1F352;Links e Âncoras</h1>
+    <h2>1. Usando links externos</h2>
+    <p>você pode acessar minhas anotações de planos de estudo do <a href="https://www.notion.so/Plano-intensivo-Introdu-o-ao-desenvolvimentos-WEB-HTML-238b40fb327a8014a9cce2465646c1a2" target="_blank" rel="external">notion</a> :)</p>
+    
+    <ul>
+        <li>para fazer com que a pessoa acesse um link externo, usamos a tag &lt; a &gt; e dentro dela, colocamos o link e o texto que será exibido</li>
+
+        <li>o atributo <strong>href</strong> é usado para definir o link</li>
+
+        <li> o atributo <strong>target</strong> é usado para definir um alvo em uma janela em branco</li>
+        
+        <li> o atributo <strong>rel</strong> é usado para definir a relação entre o site que está sendo (um link externo, que sai do meu site)</li>
+
+    </ul>
+
+   
+    <p>voce também pode acessar a minha <a href="noticias/pag003.html">terceira página</a>, onde o arquivo dela foi colocado em uma sub-pasta dentro do arquivo do index</p>
+
+   
+   <hr>
+    
+
+
+    <p>&#x1F4A1;dica: se no site voce for fazer propaganda pra uma empresa, tipo "esse site é um oferecimento de empresa xbolinha", mas voce não dá o "aval" para que quando o usuario acessar ele, o mecanisnmo de busca continue abrindo mais links nesse outro site:
+        <ol>
+            <li>use a tag &lt; a &gt; para colocar o link do site da empresa</li>
+            <li>faz o <strong>target="_blank"</strong> para abrir em uma nova tela</li>
+            <li>depois coloca <strong>rel = <u>"nofollow"</u></strong></li>
+        </ol>
+    </p>
+
+    <p>ao usar o <strong>nofollow</strong>, você tá informando ao google que está divulgando os serviços de tal cliente, mas não "põe a mão no fogo" por ele, caso ele venha a enganar alguém.</p>
+    <hr>
+
+    
+    <strong>&#x1F4A1;dica:</strong> como fazer a navegação por links internos em sub-pastas 
+        <ol>
+            <li><strong>usando links internos</strong></li>
+                <ol type="disc">
+                <li><u>&lt;a href = "link" rel="next" target="self" &gt; &lt; /a &gt;</u></li>
+                   
+                   <li>o link deve estar dentro da mesma pasta</li>
+                   <li>se o link estiver dentro de outra pasta, deve ser informado o <strong>caminho completo</strong>
+                   <br>- exemplo: &lt; a href="noticias/pag003.html"&gt; &lt;/a&gt;</li>
+                   <li><strong>./</strong> no link siginifica que o arquivo está na própria pasta</li>
+                   <li><strong>../</strong>no link siginifica que está na pasta anterior</li>
+                   <li>para voltar mais pastas em um link, usa-se um (../) para cada pasta</li>
+                </ol>
+            <li><strong>tipos de rel</strong></li>
+                <ol type="disc">
+                    <li>rel="next" para link da página seguinte</li>
+                    <li>rel="prev" para link da página anterior</li>
+                    <li>rel="nofollow" informa ao navegador que você não dá aval à página</li>
+                    <li>target="_self" indica que o link será aberto na mesma guia (ele é opcional)</li>
+                    <li>target="_blank" indica que o link será aberto em uma guia nova</li>
+                </ol>
+        </ol>
+
+          <p><a href="../index.html" rel="prev">voltar para página inicial</a></p>
+          <p><a href="aula10.html">próxima página - Aula 10. Links para downloads </a></p>
+          <p><a href="aula08.html">voltar página</a></p>
+
+</body>
+</html>
+
+
+   
+
+
+  
+    
+
+
+
+
+

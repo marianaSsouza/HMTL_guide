@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="shortcut icon" href="homemcoelho.32.png" type="image/x-icon">
+
+    <title>May-guia pagina 03</title>
+</head>
+<style>
+    body {
+        background-color: rgb(252, 217, 229);
+    }
+
+    mark {
+        background-color: lightpink;
+    }
+</style>
+<body>
+    <h1>&#x1F352; Aula 10. Links</h1>
+    <p>bem vindo a minha terceira página :)</p>
+
+    
+    <strong>&#x1F4A1;dica:</strong> como fazer a navegação por links internos em sub-pastas 
+        <ol>
+            <li><strong>usando links internos</strong></li>
+                <ol type="disc">
+                <li><u>&lt;a href = "link" rel="next" target="self" &gt; &lt; /a &gt;</u></li>
+                   
+                   <li>o link deve estar dentro da mesma pasta</li>
+                   <li>se o link estiver dentro de outra pasta, deve ser informado o <strong>caminho completo</strong>
+                   <br>- exemplo: &lt; a href="noticias/pag003.html"&gt; &lt;/a&gt;</li>
+                   <li><strong>./</strong> no link siginifica que o arquivo está na própria pasta</li>
+                   <li><strong>../</strong>no link siginifica que está na pasta anterior</li>
+                   <li>para voltar mais pastas em um link, usa-se um (../) para cada pasta</li>
+                </ol>
+            <li><strong>tipos de rel</strong></li>
+                <ol type="disc">
+                    <li>rel="next" para link da página seguinte</li>
+                    <li>rel="prev" para link da página anterior</li>
+                    <li>rel="nofollow" informa ao navegador que você não dá aval à página</li>
+                    <li>target="_self" indica que o link será aberto na mesma guia (ele é opcional)</li>
+                    <li>target="_blank" indica que o link será aberto em uma guia nova</li>
+                </ol>
+        </ol>
+
+    <p>quer retornar para primeira página? <a href="../index.html">clique aqui</a></p>
+
+</body>
+</html>
